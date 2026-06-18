@@ -1,0 +1,23 @@
+Algorithm Phrase_Analysing
+VAR:
+length = integer
+vowels = integer
+words = integer
+sentence = char
+BEGIN:
+length = 0
+vowels = 0
+words =  0
+sentence=write(write a sentence(must end with.))
+read(sentence)
+while words=!.:
+ do length = length+1
+if i=['a','e','o','i','u','A','E','O','I','U',]
+vowels = vowels+1
+if i = ' '
+words = words+1
+if i =.
+break
+write(the number of words in your sentence is  words)
+write(the number of letters in your sentence is length  )
+write(the number of vowels in your sentence is vowels)
